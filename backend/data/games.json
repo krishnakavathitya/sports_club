@@ -1,0 +1,299 @@
+[
+    {
+        "id":  1,
+        "name":  "Cricket",
+        "description":  "A bat-and-ball game played between two teams of eleven players. Learn batting, bowling, and fielding techniques.",
+        "equipment":  "Bat, Ball, Wickets, Pads, Helmet",
+        "available_slots":  15,
+        "image_url":  "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=400",
+        "trainers":  [
+                         {
+                             "id":  1,
+                             "name":  "Rahul Sharma",
+                             "specialty":  "Batting Coach",
+                             "bio":  "10+ years coaching experience. Former state-level cricketer.",
+                             "image_url":  "https://randomuser.me/api/portraits/men/1.jpg"
+                         },
+                         {
+                             "id":  2,
+                             "name":  "Amit Patel",
+                             "specialty":  "Bowling Coach",
+                             "bio":  "Specialist in fast bowling and spin techniques.",
+                             "image_url":  "https://randomuser.me/api/portraits/men/2.jpg"
+                         }
+                     ]
+    },
+    {
+        "id":  2,
+        "name":  "Football",
+        "description":  "The worlds most popular sport. Improve your dribbling, passing, and shooting skills with expert coaches.",
+        "equipment":  "Football, Cleats, Shin Guards, Jersey",
+        "available_slots":  20,
+        "image_url":  "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=400",
+        "trainers":  [
+                         {
+                             "id":  3,
+                             "name":  "Carlos Mendez",
+                             "specialty":  "Football Coach",
+                             "bio":  "UEFA certified coach with 8 years of professional experience.",
+                             "image_url":  "https://randomuser.me/api/portraits/men/3.jpg"
+                         },
+                         {
+                             "id":  4,
+                             "name":  "David Lee",
+                             "specialty":  "Goalkeeper Coach",
+                             "bio":  "Former professional goalkeeper.",
+                             "image_url":  "https://randomuser.me/api/portraits/men/4.jpg"
+                         }
+                     ]
+    },
+    {
+        "id":  3,
+        "name":  "Badminton",
+        "description":  "A fast-paced racket sport. Master smashes, drops, and net play with professional guidance.",
+        "equipment":  "Racket, Shuttlecock, Net, Court Shoes",
+        "available_slots":  12,
+        "image_url":  "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=400",
+        "trainers":  [
+                         {
+                             "id":  5,
+                             "name":  "Priya Singh",
+                             "specialty":  "Badminton Coach",
+                             "bio":  "National-level player turned coach.",
+                             "image_url":  "https://randomuser.me/api/portraits/women/1.jpg"
+                         }
+                     ]
+    },
+    {
+        "id":  4,
+        "name":  "Tennis",
+        "description":  "Develop your serve, forehand, and backhand with certified tennis coaches on professional courts.",
+        "equipment":  "Racket, Tennis Balls, Court Shoes",
+        "available_slots":  10,
+        "image_url":  "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=400",
+        "trainers":  [
+                         {
+                             "id":  6,
+                             "name":  "Sarah Johnson",
+                             "specialty":  "Tennis Coach",
+                             "bio":  "ITF certified. Specializes in serve technique.",
+                             "image_url":  "https://randomuser.me/api/portraits/women/2.jpg"
+                         },
+                         {
+                             "id":  7,
+                             "name":  "Mike Torres",
+                             "specialty":  "Personal Coach",
+                             "bio":  "Focuses on footwork and mental game.",
+                             "image_url":  "https://randomuser.me/api/portraits/men/5.jpg"
+                         }
+                     ]
+    },
+    {
+        "id":  5,
+        "name":  "Gym / Fitness",
+        "description":  "Personalized fitness training covering strength, cardio, and flexibility. Achieve your body goals.",
+        "equipment":  "Dumbbells, Resistance Bands, Mat",
+        "available_slots":  25,
+        "image_url":  "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400",
+        "trainers":  [
+                         {
+                             "id":  8,
+                             "name":  "Alex Kim",
+                             "specialty":  "Fitness Trainer",
+                             "bio":  "Certified personal trainer. Specializes in strength and conditioning.",
+                             "image_url":  "https://randomuser.me/api/portraits/men/6.jpg"
+                         },
+                         {
+                             "id":  9,
+                             "name":  "Nina Patel",
+                             "specialty":  "Yoga \u0026 Flexibility",
+                             "bio":  "Certified yoga instructor.",
+                             "image_url":  "https://randomuser.me/api/portraits/women/3.jpg"
+                         }
+                     ]
+    },
+    {
+        "id":  6,
+        "name":  "Basketball",
+        "description":  "Learn dribbling, shooting, passing, and defensive strategies. Play 5v5 or 3v3 with coached sessions.",
+        "equipment":  "Basketball, Court Shoes, Jersey",
+        "available_slots":  18,
+        "image_url":  "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=400",
+        "trainers":  [
+                         {
+                             "id":  10,
+                             "name":  "James Carter",
+                             "specialty":  "Shooting Coach",
+                             "bio":  "Former college basketball player with 6 years coaching.",
+                             "image_url":  "https://randomuser.me/api/portraits/men/20.jpg"
+                         },
+                         {
+                             "id":  11,
+                             "name":  "Lisa Monroe",
+                             "specialty":  "Defense Coach",
+                             "bio":  "Specialist in defensive positioning and team strategy.",
+                             "image_url":  "https://randomuser.me/api/portraits/women/20.jpg"
+                         }
+                     ]
+    },
+    {
+        "id":  7,
+        "name":  "Swimming",
+        "description":  "From beginner strokes to competitive techniques. Train in our Olympic-size pool with certified coaches.",
+        "equipment":  "Swimsuit, Goggles, Swim Cap, Kickboard",
+        "available_slots":  14,
+        "image_url":  "https://images.unsplash.com/photo-1530549387789-4c1017266635?w=400",
+        "trainers":  [
+                         {
+                             "id":  12,
+                             "name":  "Mark Evans",
+                             "specialty":  "Freestyle Coach",
+                             "bio":  "Former national swimmer. Specializes in freestyle and butterfly.",
+                             "image_url":  "https://randomuser.me/api/portraits/men/21.jpg"
+                         }
+                     ]
+    },
+    {
+        "id":  8,
+        "name":  "Table Tennis",
+        "description":  "Master spin, speed, and placement. Train with professional paddles on competition-grade tables.",
+        "equipment":  "Paddle, Table Tennis Ball, Table",
+        "available_slots":  16,
+        "image_url":  "https://images.unsplash.com/photo-1611251135345-18c56206b863?w=400",
+        "trainers":  [
+                         {
+                             "id":  13,
+                             "name":  "Wei Zhang",
+                             "specialty":  "Spin Technique",
+                             "bio":  "National champion with 12 years of competitive experience.",
+                             "image_url":  "https://randomuser.me/api/portraits/men/22.jpg"
+                         }
+                     ]
+    },
+    {
+        "id":  9,
+        "name":  "Boxing",
+        "description":  "Learn proper stance, footwork, jabs, and combinations. Build strength, speed, and confidence in the ring.",
+        "equipment":  "Boxing Gloves, Hand Wraps, Mouthguard, Headgear",
+        "available_slots":  10,
+        "image_url":  "https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?w=400",
+        "trainers":  [
+                         {
+                             "id":  14,
+                             "name":  "Tony Rivera",
+                             "specialty":  "Boxing Coach",
+                             "bio":  "Professional boxer turned trainer. 15 years in the sport.",
+                             "image_url":  "https://randomuser.me/api/portraits/men/23.jpg"
+                         }
+                     ]
+    },
+    {
+        "id":  10,
+        "name":  "Volleyball",
+        "description":  "Improve your serve, spike, block, and dig. Train in both indoor and beach volleyball formats.",
+        "equipment":  "Volleyball, Knee Pads, Court Shoes",
+        "available_slots":  20,
+        "image_url":  "https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=400",
+        "trainers":  [
+                         {
+                             "id":  15,
+                             "name":  "Sofia Reyes",
+                             "specialty":  "Volleyball Coach",
+                             "bio":  "International player with 10 years coaching experience.",
+                             "image_url":  "https://randomuser.me/api/portraits/women/21.jpg"
+                         }
+                     ]
+    },
+    {
+        "id":  11,
+        "name":  "Kabaddi",
+        "description":  "The traditional contact sport of South Asia. Build strength, agility, and breath control with expert raiders.",
+        "equipment":  "Sports Wear, Court Shoes",
+        "available_slots":  22,
+        "image_url":  "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400",
+        "trainers":  [
+                         {
+                             "id":  16,
+                             "name":  "Suresh Kumar",
+                             "specialty":  "Raiding Coach",
+                             "bio":  "State-level kabaddi player with 8 years coaching.",
+                             "image_url":  "https://randomuser.me/api/portraits/men/24.jpg"
+                         }
+                     ]
+    },
+    {
+        "id":  12,
+        "name":  "Cycling",
+        "description":  "Road, mountain, or track cycling. Improve endurance, speed, and technique with professional cycling coaches.",
+        "equipment":  "Bicycle, Helmet, Cycling Shoes, Gloves",
+        "available_slots":  12,
+        "image_url":  "https://plus.unsplash.com/premium_photo-1713184149461-69b0abeb3daa?fm=jpg\u0026q=60\u0026w=3000\u0026auto=format\u0026fit=crop\u0026ixlib=rb-4.1.0\u0026ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y3ljbGluZ3xlbnwwfHwwfHx8MA%3D%3D",
+        "trainers":  [
+                         {
+                             "id":  17,
+                             "name":  "Pierre Dubois",
+                             "specialty":  "Endurance Coach",
+                             "bio":  "Former Tour de France participant. Expert in road cycling.",
+                             "image_url":  "https://randomuser.me/api/portraits/men/25.jpg"
+                         }
+                     ]
+    },
+    {
+        "id":  13,
+        "name":  "Archery",
+        "description":  "Develop focus, precision, and breath control. Train with recurve and compound bows under expert guidance.",
+        "equipment":  "Bow, Arrows, Arm Guard, Finger Tab, Target",
+        "available_slots":  8,
+        "image_url":  "https://images.unsplash.com/photo-1555597673-b21d5c935865?w=400",
+        "trainers":  [
+                         {
+                             "id":  18,
+                             "name":  "Deepa Nair",
+                             "specialty":  "Recurve Archery",
+                             "bio":  "National archery champion. Certified World Archery coach.",
+                             "image_url":  "https://randomuser.me/api/portraits/women/22.jpg"
+                         }
+                     ]
+    },
+    {
+        "id":  14,
+        "name":  "Skating",
+        "description":  "Learn ice or roller skating from scratch or advance your skills. Balance, speed, and style training available.",
+        "equipment":  "Skates, Helmet, Knee Pads, Elbow Pads",
+        "available_slots":  15,
+        "image_url":  "https://cdn.pixabay.com/photo/2017/07/01/08/15/inline-speed-skating-2460832_1280.jpg",
+        "trainers":  [
+                         {
+                             "id":  19,
+                             "name":  "Anna Kowalski",
+                             "specialty":  "Figure Skating",
+                             "bio":  "Former competitive figure skater with 10 years coaching.",
+                             "image_url":  "https://randomuser.me/api/portraits/women/23.jpg"
+                         }
+                     ]
+    },
+    {
+        "id":  15,
+        "name":  "Martial Arts",
+        "description":  "Train in Karate, Taekwondo, or Judo. Build discipline, self-defense skills, and physical fitness.",
+        "equipment":  "Gi/Uniform, Belt, Mouthguard, Protective Gear",
+        "available_slots":  18,
+        "image_url":  "https://images.unsplash.com/photo-1555597408-26bc8e548a46?w=400",
+        "trainers":  [
+                         {
+                             "id":  20,
+                             "name":  "Kenji Tanaka",
+                             "specialty":  "Karate \u0026 Judo",
+                             "bio":  "3rd Dan black belt. 20 years of martial arts experience.",
+                             "image_url":  "https://randomuser.me/api/portraits/men/26.jpg"
+                         },
+                         {
+                             "id":  21,
+                             "name":  "Park Ji-won",
+                             "specialty":  "Taekwondo",
+                             "bio":  "Olympic-level Taekwondo coach with international medals.",
+                             "image_url":  "https://randomuser.me/api/portraits/men/27.jpg"
+                         }
+                     ]
+    }
+]
