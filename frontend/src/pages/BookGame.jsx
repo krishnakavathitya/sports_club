@@ -96,9 +96,8 @@ export default function BookGame() {
             <form onSubmit={handleBook} className="space-y-5">
               <div>
                 <label className="label flex items-center gap-1"><User size={11} /> Trainer (optional)</label>
-                <select className="input" value={form.trainer_id}
-                  onChange={e => setForm({ ...form, trainer_id: e.target.value })}>
-                  <option value="">Auto-assign trainer</option>
+                <select className="input" value={form.trainer_id} onChange={e => setForm({ ...form, trainer_id: e.target.value })} style={{colorScheme:"dark",background:"#111",color:"white"}}>
+                  <option value="" style={{background:"#111",color:"white"}}>Auto-assign trainer</option>
                   {game.trainers?.map(t => (
                     <option key={t.id} value={t.id}>{t.name} — {t.specialty}</option>
                   ))}
@@ -208,3 +207,5 @@ export default function BookGame() {
     </div>
   )
 }
+
+
